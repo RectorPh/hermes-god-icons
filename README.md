@@ -12,9 +12,9 @@ Repo có ba phần:
 | `ico/` | 70 file `.ico` (16–256 px) để gắn cho shortcut trên Windows. |
 | `install.ps1` | Cài theme Aether (từ [melinenguyen/hermes-aether-meline-customized](https://github.com/melinenguyen/hermes-aether-meline-customized)), plugin `agent-avatar` và shortcut **Hermes** ngoài Desktop có icon bạn chọn. |
 
-## Vì sao trên Windows không đổi được icon taskbar
+## Muốn đổi icon trên taskbar Windows
 
-Hermes cho Windows được cài dưới dạng gói MSIX. Icon trên taskbar và Start menu nằm trong gói đó, mà gói có chữ ký số, nên muốn đổi thì phải đóng gói và ký lại app. Shortcut ngoài Desktop là chỗ duy nhất gắn được icon riêng: shortcut hiện icon bạn chọn, còn khi Hermes đang chạy thì taskbar vẫn hiện icon Hermes gốc.
+Dùng [hermes-icon-switcher](https://github.com/RectorPh/hermes-icon-switcher): gói đó đổi được icon taskbar ngay trong Hermes, lấy icon từ repo này. Bộ cài ở đây chỉ gắn icon cho shortcut ngoài Desktop, còn taskbar vẫn hiện icon gốc.
 
 Trên macOS thì đổi được cả icon trong Dock, nhưng việc đó cần thêm một job nền riêng. Repo này không có job đó.
 
